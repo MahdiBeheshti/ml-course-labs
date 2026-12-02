@@ -18,5 +18,3 @@ This week covers the ML project lifecycle, data types, the main types of ML syst
 
 - `01_hw_scores.py`: pure-Python student scores exercise (built-in Python only)
 - `02_hw_library.py`: pure-Python library management system (built-in Python only)
-
-
